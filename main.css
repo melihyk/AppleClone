@@ -1,0 +1,701 @@
+@import url('https://fonts.cdnfonts.com/css/sf-pro-display?styles=98774');
+*{
+   margin: 0px;
+   padding: 0px;
+   box-sizing: border-box;
+}
+
+.global-nav{
+   position: fixed;
+   z-index: 1000;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   height: 44px;
+   width: 100%;
+   background-color: rgb(255 255 255 / 80%);    
+   backdrop-filter: saturate(180%) blur(20px);
+}
+
+.global-nav-items{
+   width: 52%;
+   height: 44px; 
+   z-index: 5; 
+   
+}
+.global-nav-items > ul{
+   display: flex;
+   justify-content: space-around;
+   list-style-type: none;
+   align-items: center;
+  
+}
+.drop-menu{
+   position: absolute;
+   background-color: #fff;
+   width: 100%;
+   height: 400px;
+   justify-items: center;
+   left: 0;
+   top: 44px;
+   opacity: 0;
+   transform:translateY(-200%);
+   transition: all 0.5s ease-in-out;
+}
+.drop-menu ul{
+   margin-left: 180px;
+   margin-top: 50px;
+   float: left;
+   list-style-type: none;
+   
+}
+.drop-menu ul:first-child{
+   margin-left: 480px;
+}
+.drop-menu ul:first-child li a{
+     font-size: 24px;
+     font-weight: 600;
+     margin-top: 12px;
+}
+.drop-menu ul li a{
+     font-size: 13px;
+     margin-top: 12px;
+     font-family: 'SF Pro Display', sans-serif; 
+    
+}
+
+.global-nav-items ul li:hover .drop-menu{
+   opacity: 1;
+   transform:translateY(0px);
+}
+
+.global-nav-items li a{
+   text-decoration: none;
+   font-size: 12px;
+   color: rgb(0 0 0 / 80%);
+   font-family: 'SF Pro Display', sans-serif;                                            
+   font-weight: 600px;
+   display: block;  
+}
+
+.iphone-wrapper{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+}
+.iphone-link{
+   padding-top: 47px;
+   z-index: 999;
+   position: absolute;
+   margin-top: -490px;
+}
+.iphone-link h1{
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 58px;
+   line-height: 1.07143;
+   font-weight: 300px;
+}
+.iphone-link h2{
+   font-family: 'SF Pro Display', sans-serif;  
+    font-size: 28px;
+    font-weight: inherit;
+    letter-spacing: .007em;
+    margin-top: 6px;
+    color: #1d1d1f;
+}
+.iphone-btn{
+   margin-top: 28px;
+   font-weight: 400;
+}
+.iphone-btn a:first-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 11px 21px 11px 21px;
+   color: rgb(255, 255, 255);
+   background-color: #0071e3;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+}
+.iphone-btn a:last-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 11px 21px 11px 21px;
+   color: rgb(255, 255, 255);
+   background-color: #f5f5f7;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+   color: #0071e3;
+   border: solid;
+   border-color: #0071e3;
+   border-width: 1px;
+   margin-left: 13px;
+}
+.iphone-btn a:last-child:hover{
+   background-color: #0071e3;
+   color: #fff;
+}
+
+.iphone-img{
+   background-image: url(https://www.apple.com/tr/home/built_includes/heroes/iphone-family/images/hero_iphone_family__fuz5j2v5xx6y_largetall.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: 3008px 692px;
+   width: 100%;
+   height: 692px;
+   justify-content: center;
+   position: relative;
+}
+
+.macbook-wrapper{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   margin-top: 12px;
+}
+.macbook-link{
+   padding-top: 47px;
+   position: absolute;
+   z-index: 999;
+   margin-top: -490px;
+}
+.macbook-link h1{
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 58px;
+   line-height: 1.07143;
+   font-weight: 300px;
+}
+.macbook-link h2{
+   font-family: 'SF Pro Display', sans-serif;  
+    font-size: 28px;
+    font-weight: inherit;
+    letter-spacing: .007em;
+    margin-top: 6px;
+    color: #1d1d1f;
+}
+.macbook-btn{
+   margin-top: 28px;
+   font-weight: 400;
+}
+.macbook-btn a:first-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 11px 21px 11px 21px;
+   color: rgb(255, 255, 255);
+   background-color: #0071e3;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+}
+.macbook-btn a:last-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 11px 21px 11px 21px;
+   color: rgb(255, 255, 255);
+   background-color: transparent;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+   color: #0071e3;
+   border: solid;
+   border-color: #0071e3;
+   border-width: 1px;
+   margin-left: 13px;
+}
+.macbook-btn a:last-child:hover{
+   background-color: #0071e3;
+   color: #fff;
+}
+
+.macbook-img{
+   background-image: url(https://www.apple.com/tr/home/images/heroes/macbook-air/hero_macbook_air_avail__fpm99qgohx2e_large.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: 3008px 692px;
+   width: 100%;
+   height: 692px;
+   justify-content: center;
+   position: relative;
+}
+
+
+
+.ipad-wrapper{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   margin-top: 12px;
+}
+.ipad-link{
+   padding-top: 47px;
+   position: absolute;
+   z-index: 999;
+   margin-top: -490px;
+}
+.ipad-link h1{
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 58px;
+   line-height: 1.07143;
+   font-weight: 300px;
+   color: #fff;
+}
+.ipad-link h2{
+   font-family: 'SF Pro Display', sans-serif;  
+    font-size: 28px;
+    font-weight: inherit;
+    letter-spacing: .007em;
+    margin-top: 6px;
+    color: #fff;
+}
+.ipad-btn{
+   margin-top: 28px;
+   font-weight: 400;
+}
+.ipad-btn a:first-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 11px 21px 11px 21px;
+   color: rgb(255, 255, 255);
+   background-color: #0071e3;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+}
+.ipad-btn a:last-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 11px 21px 11px 21px;
+   color: rgb(255, 255, 255);
+   background-color: transparent;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+   color: #0071e3;
+   border: solid;
+   border-color: #0071e3;
+   border-width: 1px;
+   margin-left: 13px;
+}
+.ipad-btn a:last-child:hover{
+   background-color: #0071e3;
+   color: #fff;
+}
+
+.ipad-img{
+   background-image: url(https://www.apple.com/v/home/cg/images/heroes/ipad-pro/hero_ipadpro_avail__d6ddfjws77ue_large.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: 3008px 692px;
+   width: 100%;
+   height: 692px;
+   justify-content: center;
+   position: relative;
+}
+
+.main-container{
+   display: grid;
+   grid-template-columns: auto auto;
+   grid-template-rows: 580px 580px;
+   row-gap: 10px;
+   column-gap: 10px;
+   padding: 10px;
+}
+
+.watch-wrapper{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   margin-top: 12px;
+}
+.watch-link{
+   
+   padding-top: 47px;
+   position: absolute;
+   z-index: 999;
+   margin-top: -380px;
+}
+.watch-logo{
+   margin-left: 50px;
+   width: 200px;
+   height: 57px;
+   background-repeat: no-repeat;
+   background-image: url(https://www.apple.com/v/home/cg/images/logos/apple-watch-series-10/promo_logo_apple_watch_series_10__qk5vaa89vnm2_large.png);
+}
+.watch-link h1{
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 45px;
+   line-height: 1.07143;
+   font-weight: 300px;
+    color: #1d1d1f;
+}
+.watch-link h2{
+   font-family: 'SF Pro Display', sans-serif;  
+    font-size: 20px;
+    font-weight: inherit;
+    letter-spacing: .007em;
+    margin-top: 10px;
+    color: #1d1d1f;
+}
+.watch-btn{
+   margin-top: 28px;
+   font-weight: 400;
+}
+.watch-btn a:first-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: #0071e3;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+}
+.watch-btn a:last-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: transparent;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+   color: #0071e3;
+   border: solid;
+   border-color: #0071e3;
+   border-width: 1px;
+   margin-left: 13px;
+}
+.watch-btn a:last-child:hover{
+   background-color: #0071e3;
+   color: #fff;
+}
+
+.watch-img{
+   background-image: url(https://www.apple.com/v/home/cg/images/promos/apple-watch-series-10/promo_apple_watch_series_10_avail_lte__c70y29goir42_large.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   background-size: auto 580px;
+   width: 100%;
+   height: 692px;
+   justify-content: center;
+   position: relative;
+}
+
+
+.airpods-wrapper{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   margin-top: 12px;
+}
+.airpods-link{
+   
+   padding-top: 47px;
+   position: absolute;
+   z-index: 999;
+   margin-top: 280px;
+}
+
+.airpods-link h1{
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 45px;
+   line-height: 1.07143;
+   font-weight: 300px;
+    color: #fff;
+}
+.airpods-link h2{
+   font-family: 'SF Pro Display', sans-serif;  
+    font-size: 20px;
+    font-weight: inherit;
+    letter-spacing: .007em;
+    margin-top: 10px;
+     color: #fff;
+}
+.airpods-btn{
+   margin-top: 28px;
+   font-weight: 400;
+}
+.airpods-btn a:first-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: #0071e3;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+}
+.airpods-btn a:last-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: transparent;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+   color: #0071e3;
+   border: solid;
+   border-color: #0071e3;
+   border-width: 1px;
+   margin-left: 13px;
+}
+.airpods-btn a:last-child:hover{
+   background-color: #0071e3;
+   color: #fff;
+}
+
+.airpods-img{
+   background-image: url(https://www.apple.com/v/home/cg/images/promos/airpods-4/promo_airpods_4_avail__bl22kvpg6ez6_large.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   background-size: auto 580px;
+   width: 100%;
+   height: 692px;
+   justify-content: center;
+   position: relative;
+}
+
+
+.macbookPro-wrapper{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   margin-top: 12px;
+}
+.macbookPro-link{
+   
+   padding-top: 47px;
+   position: absolute;
+   z-index: 999;
+   margin-top: -380px;
+}
+.macbookPro-link h1{
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 45px;
+   line-height: 1.07143;
+   font-weight: 300px;
+    color: #fff;
+}
+.macbookPro-link h2{
+   font-family: 'SF Pro Display', sans-serif;  
+    font-size: 20px;
+    font-weight: inherit;
+    letter-spacing: .007em;
+    margin-top: 10px;
+     color: #fff;
+}
+.macbookPro-btn{
+   margin-top: 28px;
+   font-weight: 400;
+}
+.macbookPro-btn a:first-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: #0071e3;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+}
+.macbookPro-btn a:last-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: transparent;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+   color: #0071e3;
+   border: solid;
+   border-color: #0071e3;
+   border-width: 1px;
+   margin-left: 13px;
+}
+.macbookPro-btn a:last-child:hover{
+   background-color: #0071e3;
+   color: #fff;
+}
+
+.macbookPro-img{
+   background-image: url(https://www.apple.com/v/home/cg/images/promos/macbook-pro/promo_macbookpro_announce__gdf98j6tj2ie_large.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   background-size: auto 580px;
+   width: 100%;
+   height: 692px;
+   justify-content: center;
+   position: relative;
+}
+
+.airpodsMax-wrapper{
+   text-align: center;
+   align-items: center;
+   justify-content: center;
+   display: flex;
+   margin-top: 12px;
+}
+.airpodsMax-link{
+   padding-top: 47px;
+   position: absolute;
+   z-index: 999;
+   margin-top: 280px;
+}
+
+.airpodsMax-link h1{
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 45px;
+   line-height: 1.07143;
+   font-weight: 300px;
+    color: #1d1d1f;
+}
+.airpodsMax-link h2{
+   font-family: 'SF Pro Display', sans-serif;  
+    font-size: 20px;
+    font-weight: inherit;
+    letter-spacing: .007em;
+    margin-top: 10px;
+     color: #1d1d1f;
+}
+.airpodsMax-btn{
+   margin-top: 28px;
+   font-weight: 400;
+}
+.airpodsMax-btn a:first-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: #0071e3;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+}
+.airpodsMax-btn a:last-child{
+   font-size: 17px;
+   text-decoration: none;
+   padding: 7px 15px 7px 15px;
+   color: rgb(255, 255, 255);
+   background-color: transparent;
+   border-radius: 980px;
+   font-family: 'SF Pro Display', sans-serif;  
+   cursor: pointer; 
+   color: #0071e3;
+   border: solid;
+   border-color: #0071e3;
+   border-width: 1px;
+   margin-left: 13px;
+}
+.airpodsMax-btn a:last-child:hover{
+   background-color: #0071e3;
+   color:#1d1d1f;
+}
+
+.airpodsMax-img{
+   background-image: url(https://www.apple.com/v/home/cg/images/promos/airpods-max/promo_airpodsmax_avail__cedra1t5ghn6_large.jpg);
+   background-repeat: no-repeat;
+   background-position: center;
+   background-size: cover;
+   background-size: auto 580px;
+   width: 100%;
+   height: 692px;
+   justify-content: center;
+   position: relative;
+}
+footer{
+   text-align: center;
+   justify-content: center;
+   align-items: center;
+   display: flex;
+   background-color: rgb(245, 245, 247);
+   margin-top: 15px;
+}
+.global-content{
+   width: 980px;
+   text-align: justify;
+
+}
+.footer-text{
+  margin-top: 20px;
+ 
+}
+footer span{
+   display: block;
+   color: rgb(0 0 0 / 56%);
+   font-size: 13px;
+   font-family: 'SF Pro Display', sans-serif;  
+   line-height: 1.3em;
+   letter-spacing: 0.01em;
+}
+footer hr{
+   margin-top: 20px;
+   margin-bottom: 20px;
+}
+.directory-column-5{
+   display: grid;
+   grid-template-columns: auto auto auto auto auto;
+   grid-template-rows: 1fr;
+   margin-bottom: 30px;
+}
+.directory-column{
+   line-height: 26px;
+   letter-spacing: 0.01em;
+}
+.column-section ul{
+   display:inline-block;
+    cursor: pointer; 
+   font-size: 13px;
+   list-style-type: none;
+   font-family: 'SF Pro Display', sans-serif;  
+   color: #0000008f;
+}
+.column-section ul li:hover{
+   text-decoration: underline;
+}
+.column-section h3{
+   color: rgb(0 0 0 / 88%);
+   font-family: 'SF Pro Display', sans-serif;  
+   font-size: 13px;
+}
+.footer-shop a{
+   color: #0071e3;
+}
+.footer-contact hr{
+ margin: 20px 0px 20px 0px;
+}
+
+.footer-links ul{
+    
+   display: flex;
+   margin-top: 5px;
+   font-size: 13px;
+   list-style-type: none;
+   font-family: 'SF Pro Display', sans-serif;  
+   color: rgb(0 0 0 / 56%);
+   margin-bottom: 20px;
+}
+.footer-links ul li{
+    text-decoration: none;
+    cursor: pointer; 
+}
+.footer-links ul li:hover{
+    text-decoration: underline;
+    
+}
+.footer-links ul li:not(:last-of-type)::after{
+   content: '|';
+   margin-left: 9px;
+   margin-right: 9px;
+}
